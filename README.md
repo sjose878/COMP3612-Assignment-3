@@ -1,5 +1,10 @@
 <h1>Overview</h1>
-<p>This is my COMP361 assignment where I made a Node API.</p>
+<p>This is my COMP3612 assignment where I made an API that queries data from three separate JSON files. The API returns queried data in JSON format.</p>
+
+<h1>Built with</h1>
+<strong>Node</strong><span> - JavaScript runtime</span><br>
+<strong>Express</strong><span> - Routing</span><br>
+<strong>Render</strong><span> - Deployment - </span><a href="https://comp3612-assignment-3-node-api.onrender.com">https://comp3612-assignment-3-node-api.onrender.com</a>
 <h1>Test Links</h1>
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/paintings">/api/paintings</a><br>
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/433">/api/painting/433</a><br>
