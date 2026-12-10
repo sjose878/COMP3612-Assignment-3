@@ -1,12 +1,9 @@
-const provider = require('./data-provider.js'); 
-const artists = provider[0].data;
-
 // For error messages
 const jsonMessage = (msg) => { 
     return { message : msg }; 
 };
 
-// Returns JSON for all paintings
+// Returns JSON for all artists
 const handleAllArtists = (artists, app) => {     
     app.get('/api/artists', (req,resp) => { resp.json(artists) } ); 
 };

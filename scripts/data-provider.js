@@ -11,7 +11,7 @@ const artists = JSON.parse(jsonDataArtists);
 
 const jsonPathGalleries = path.join(__dirname, 'data', fileGalleries); 
 const jsonDataGalleries = fs.readFileSync(jsonPathGalleries, 'utf8'); 
-const galleries = JSON.parse(jsonDataArtists);
+const galleries = JSON.parse(jsonDataGalleries);
 
 const jsonPathPaintings = path.join(__dirname, 'data', filePaintings); 
 const jsonDataPaintings = fs.readFileSync(jsonPathPaintings, 'utf8'); 
@@ -28,6 +28,6 @@ module.exports = [
     },
     {
         filename: filePaintings,
-        data: filePaintings
+        data: paintings
     }
 ];

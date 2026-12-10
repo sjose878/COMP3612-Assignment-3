@@ -14,6 +14,10 @@ const routerArtists = require('./scripts/artist-router.js');
 routerArtists.handleAllArtists(artists, app);
 routerArtists.handleArtistCountry(artists, app);
 
+const routerGalleries = require('./scripts/gallery-router.js');
+routerGalleries.handleAllGalleries(galleries, app);
+routerGalleries.handleGalleryCountry(galleries, app);
+
 let port = 8080; 
 app.listen(port, () => { 
     console.log("Server running at port= " + port);
