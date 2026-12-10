@@ -4,11 +4,11 @@ const jsonMessage = (msg) => {
 };
 
 // Returns JSON for all galleries
-const handleAllGalleries = (galleries, app) => {
-    console.log("Gallery router invoked")     
+const handleAllGalleries = (galleries, app) => {   
     app.get('/api/galleries', (req,resp) => { resp.json(galleries) } ); 
 };
 
+// Returns JSON for all galleries from specified country
 const handleGalleryCountry = (galleries, app) => {
     app.get('/api/galleries/:country', (req,resp) => {
         const countryToFind = req.params.country.toLowerCase();
@@ -17,7 +17,7 @@ const handleGalleryCountry = (galleries, app) => {
         if(matches.length > 0) {
             resp.json(matches);
         } else {
-            resp.json(jsonMessage(`No galleries from ${countryToFind} found.`))
+            resp.json(jsonMessage(`No galleries from ${countryToFind} found.`));
         }
     });
 };

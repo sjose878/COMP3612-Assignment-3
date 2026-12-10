@@ -17,7 +17,7 @@ const handleArtistCountry = (artists, app) => {
         if(matches.length > 0) {
             resp.json(matches);
         } else {
-            resp.json(jsonMessage(`No artists from ${countryToFind} found.`))
+            resp.json(jsonMessage(`No artists from ${countryToFind} found.`));
         }
     });
 };

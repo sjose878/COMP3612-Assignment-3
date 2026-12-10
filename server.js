@@ -18,6 +18,10 @@ const routerGalleries = require('./scripts/gallery-router.js');
 routerGalleries.handleAllGalleries(galleries, app);
 routerGalleries.handleGalleryCountry(galleries, app);
 
+const routerPaintings = require('./scripts/painting-router.js');
+routerPaintings.handleAllPaintings(paintings, app);
+routerPaintings.handlePaintingId(paintings, app);
+
 let port = 8080; 
 app.listen(port, () => { 
     console.log("Server running at port= " + port);
