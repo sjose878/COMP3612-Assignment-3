@@ -16,4 +16,8 @@
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/color/coffee%20bean">/api/painting/color/coffee%20bean</a><br>
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/color/kcvhvxchbkcj">/api/painting/color/kcvhvxchbkcj</a><br>
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/artists">/api/artists</a><br>
-<a href="https://comp3612-assignment-3-node-api.onrender.com/api/artists/Netherlands">/api/artists/Netherlands</a>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/artists/Netherlands">/api/artists/Netherlands</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/artists/sdfjjsdf">/api/artists/sdfjjsdf</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/galleries">/api/galleries</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/galleries/france">/api/galleries/france</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/galleries/kcvhvxchbkcj">/api/galleries/kcvhvxchbkcj</a>
