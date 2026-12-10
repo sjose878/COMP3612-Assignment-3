@@ -21,6 +21,7 @@ routerGalleries.handleGalleryCountry(galleries, app);
 const routerPaintings = require('./scripts/painting-router.js');
 routerPaintings.handleAllPaintings(paintings, app);
 routerPaintings.handlePaintingId(paintings, app);
+routerPaintings.handlePaintingGallery(paintings, app);
 
 let port = 8080; 
 app.listen(port, () => { 
