@@ -22,6 +22,8 @@ const routerPaintings = require('./scripts/painting-router.js');
 routerPaintings.handleAllPaintings(paintings, app);
 routerPaintings.handlePaintingId(paintings, app);
 routerPaintings.handlePaintingGallery(paintings, app);
+routerPaintings.handlePaintingArtist(paintings, app);
+routerPaintings.handlePaintingYear(paintings, app);
 
 let port = 8080; 
 app.listen(port, () => { 

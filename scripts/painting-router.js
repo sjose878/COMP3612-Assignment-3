@@ -17,7 +17,7 @@ const handlePaintingId = (paintings, app) => {
         if (matches.length > 0) {
             resp.json(matches);
         } else {
-            resp.json(jsonMessage(`No paintings found with paintingID: ${idToFind}`))
+            resp.json(jsonMessage(`No paintings found with paintingID: ${idToFind}`));
         }
     });
 };
@@ -31,17 +31,39 @@ const handlePaintingGallery  = (paintings, app) => {
         if (matches.length > 0) {
             resp.json(matches);
         } else {
-            resp.json(jsonMessage(`No paintings found with GalleryID: ${idToFind}`))
+            resp.json(jsonMessage(`No paintings found with galleryID: ${idToFind}`));
         }
     });
 };
 
+// Returns JSON for paintings whose artist id matches the provided artist id
 const handlePaintingArtist = (paintings, app) => {
-    
+    app.get('/api/painting/artist/:id', (req,resp) => {
+        const idToFind = req.params.id;
+        const matches = paintings.filter(p => idToFind == p.artist.artistID);
+
+        if (matches.length > 0) {
+            resp.json(matches);
+        } else {
+            resp.json(jsonMessage(`No paintings found with artistID: ${idToFind}`));
+        }
+    });
 };
 
+// Returns JSON for paintings who yearOfWork is between the two supplied values.
 const handlePaintingYear = (paintings, app) => {
-    
+    app.get('/api/painting/year/:min/:max', (req,resp) => {
+        const min = req.params.min;
+        const max = req.params.max;
+        const matches = paintings.filter(p => min <= p.yearOfWork && p.yearOfWork <= max);
+
+
+        if (matches.length > 0) {
+            resp.json(matches);
+        } else {
+            resp.json(jsonMessage(`No paintings found with yearOfWork between ${min} and ${max}`));
+        }
+    });
 };
 
 const handlePaintingTitle = (paintings, app) => {
