@@ -25,6 +25,7 @@ routerPaintings.handlePaintingGallery(paintings, app);
 routerPaintings.handlePaintingArtist(paintings, app);
 routerPaintings.handlePaintingYear(paintings, app);
 routerPaintings.handlePaintingTitle(paintings, app);
+routerPaintings.handlePaintingColor(paintings, app);
 
 let port = 8080; 
 app.listen(port, () => { 

@@ -81,8 +81,23 @@ const handlePaintingTitle = (paintings, app) => {
     });
 };
 
+// Returns JSON of paintings whose dominant colors contains the name of the color provided 
 const handlePaintingColor = (paintings, app) => {
-    
+    app.get('/api/painting/color/:name', (req,resp) => {
+        const colorToFind = req.params.name.toLowerCase();
+        
+        const matches = paintings.filter(
+            p => p.details.annotation.dominantColors.some(
+                c => c.name.toLowerCase() === colorToFind
+            )
+        );
+
+        if(matches.length > 0) {
+            resp.json(matches);
+        } else {
+            resp.json(jsonMessage(`No paintings with the color ${colorToFind} found.`));
+        }
+    });
 };
 
 module.exports = {
