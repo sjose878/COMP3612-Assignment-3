@@ -10,10 +10,11 @@ const galleries = provider[1].data;
 const paintings = provider[2].data;
 
 // API routes
-
+const routerArtists = require('./scripts/artist-router.js');
+routerArtists.handleAllArtists(artists, app);
+routerArtists.handleArtistCountry(artists, app);
 
 let port = 8080; 
 app.listen(port, () => { 
     console.log("Server running at port= " + port);
-    console.log(artists);
 });
