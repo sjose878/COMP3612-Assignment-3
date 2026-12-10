@@ -57,7 +57,6 @@ const handlePaintingYear = (paintings, app) => {
         const max = req.params.max;
         const matches = paintings.filter(p => min <= p.yearOfWork && p.yearOfWork <= max);
 
-
         if (matches.length > 0) {
             resp.json(matches);
         } else {
@@ -66,8 +65,20 @@ const handlePaintingYear = (paintings, app) => {
     });
 };
 
+// Returns JSON of paintings whose title includes provided text
 const handlePaintingTitle = (paintings, app) => {
-    
+    app.get('/api/painting/title/:text', (req,resp) => {
+        const substring = req.params.text.toLowerCase();
+        const matches = paintings.filter(
+            p => p.title.toLowerCase().includes(substring)
+        );
+
+        if(matches.length > 0) {
+            resp.json(matches);
+        } else {
+            resp.json(jsonMessage(`No paintings with "${substring}" in their title found.`));
+        }
+    });
 };
 
 const handlePaintingColor = (paintings, app) => {
