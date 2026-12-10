@@ -6,4 +6,11 @@
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/43374534856">/api/painting/43374534856</a><br>
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/gallery/7">/api/painting/gallery/7</a><br>
 <a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/gallery/43374534856">/api/painting/gallery/43374534856</a><br>
-<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/artist/106">/api/painting/artist/106</a>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/artist/106">/api/painting/artist/106</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/artist/43374534856">/api/painting/artist/43374534856</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/year/1850/1900">/api/painting/year/1850/1900</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/year/2200/2400">/api/painting/year/2200/2400</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/title/self">/api/painting/title/self</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/title/dfjkghdfkgh">/api/painting/title/dfjkghdfkgh</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/color/NAPA">/api/painting/color/NAPA</a><br>
+<a href="https://comp3612-assignment-3-node-api.onrender.com/api/painting/color/coffee%20bean">/api/painting/color/coffee%20bean</a>
